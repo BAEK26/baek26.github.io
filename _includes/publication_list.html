@@ -1,0 +1,12 @@
+{% assign years = site.data.publications | keys | sort | reverse %}
+<div class="publication-list">
+  {% for year in years %}
+    {% assign papers = site.data.publications[year] %}
+    {% if papers and papers.size > 0 %}
+      {% if include.show_years %}<h2 class="publication-year">{{ year }}</h2>{% endif %}
+      {% for paper in papers %}
+        {% include publication_item.html pub=paper year=year %}
+      {% endfor %}
+    {% endif %}
+  {% endfor %}
+</div>

@@ -1,25 +1,25 @@
-<article class="pub">
-  <h3 class="pub-title">{{ include.pub.title }}</h3>
-  <div class="pub-authors">
-    {% include author_list.html authors=include.pub.authors me=include.me %}
-  </div>
-  <div class="pub-venue">
-    <em>{{ include.pub.venue }}</em>
-    {% assign y = include.pub.year | default: include.year %}
-    {% if y %} · {{ y }}{% endif %}
-  </div>
-  <div class="pub-links">
-    {% if include.pub.pdf %}<a href="{{ include.pub.pdf }}">PDF</a>{% endif %}
-    {% if include.pub.arxiv %}{% if include.pub.pdf %} · {% endif %}<a href="{{ include.pub.arxiv }}">arXiv</a>{% endif %}
-    {% if include.pub.code %}{% if include.pub.pdf or include.pub.arxiv %} · {% endif %}<a href="{{ include.pub.code }}">Code</a>{% endif %}
-    {% if include.pub.project_url %}{% if include.pub.pdf or include.pub.arxiv or include.pub.code %} · {% endif %}<a href="{{ include.pub.project_url }}">Project</a>{% endif %}
-    {% if include.pub.bibtex %}{% if include.pub.pdf or include.pub.arxiv or include.pub.code or include.pub.project_url %} · {% endif %}<button class="bibtex-toggle" type="button" aria-expanded="false" aria-controls="bib-{{ include.pub.id | default: include.pub.title | slugify }}">BibTeX</button>
-      <pre id="bib-{{ include.pub.id | default: include.pub.title | slugify }}" class="bibtex" hidden><code>{{ include.pub.bibtex | escape }}</code></pre>
+{% assign paper = include.pub %}
+<article class="publication">
+  <span class="venue-label">{{ paper.venue_short | default: paper.venue }}</span>
+  <div class="publication-content">
+    <h3>
+      {% if paper.paper %}<a href="{{ paper.paper }}">{{ paper.title }}</a>{% else %}{{ paper.title }}{% endif %}
+    </h3>
+    <p class="publication-authors">{% include author_list.html authors=paper.authors %}</p>
+    <p class="publication-meta">{{ paper.venue }}, {{ paper.year | default: include.year }}</p>
+    {% if paper.pdf or paper.arxiv or paper.code or paper.project_url or paper.bibtex %}
+    <div class="publication-links">
+      {% if paper.pdf %}<a href="{{ paper.pdf }}">PDF</a>{% endif %}
+      {% if paper.arxiv %}<a href="{{ paper.arxiv }}">arXiv</a>{% endif %}
+      {% if paper.code %}<a href="{{ paper.code }}">Code</a>{% endif %}
+      {% if paper.project_url %}<a href="{{ paper.project_url }}">Project</a>{% endif %}
+      {% if paper.bibtex %}
+      <details class="publication-citation">
+        <summary>BibTeX</summary>
+        <pre><code>{{ paper.bibtex | escape }}</code></pre>
+      </details>
+      {% endif %}
+    </div>
     {% endif %}
   </div>
-  {% if include.pub.tags %}
-  <div class="pub-tags">
-    {% for t in include.pub.tags %}<span class="tag">#{{ t }}</span>{% endfor %}
-  </div>
-  {% endif %}
 </article>
