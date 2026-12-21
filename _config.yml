@@ -1,5 +1,5 @@
 title: "Jongeun Baek"
-description: "AI Researcher — Reliable NLP/LLMs, Hallucination, Mechanistic Interpretability"
+description: "Jongeun Baek researches language model reliability and mechanistic interpretability at KAIST."
 # 본인 이름(퍼블리케이션에서 bold 처리 기준)
 owner_name: "Jong-eun Baek"
 
@@ -12,22 +12,21 @@ markdown: kramdown
 kramdown:
   input: GFM
 
-# 사이트 네비게이션 메뉴 (사이드바에서 사용)
 nav:
   - title: "About"
-    url: "/#about"
-  - title: "News"
-    url: "/#news"
+    url: "/"
   - title: "Publications"
-    url: "/#publications"
+    url: "/publications/"
+  - title: "Projects"
+    url: "/#projects"
   - title: "CV"
     url: "/cv/"
 
 # 소셜/링크
 profile:
-  role: "M.S. Student @ KAIST SAIL"
-  affiliation: "Advisor: Prof. Jaesik Choi"
-  location: "Seoul, South Korea"
+  role: "M.S. student"
+  affiliation: "KAIST SAIL"
+  affiliation_url: "https://sailab.kaist.ac.kr/en/members/jongeun-baek"
   email: "jongeun.baek@kaist.ac.kr"
   github: "https://github.com/BAEK26"
   scholar: "https://scholar.google.com/citations?user=SaSaOY4AAAAJ"

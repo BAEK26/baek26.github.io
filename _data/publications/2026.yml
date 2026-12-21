@@ -5,12 +5,15 @@
 - title: "Decision Path Tracing for Causal Analysis in Transformers"
   authors: ["Won Jo", "Dahee Kwon", "Jongeun Baek", "Cheongwoong Kang", "Jaesik Choi"]
   venue: "NeurIPS"
+  paper: "https://neurips.cc/virtual/2026/poster/153801"
   tags: ["Transformers", "Causal Path", "Circuit", "Mechanistic Interpretability"]
 - title: "Beyond Paraphrases: Generalization Across Task Formats in Parametric Knowledge Editing"
   authors: ["Cheongwoong Kang", "Jongeun Baek", "Yeonjea Kim", "Jaesik Choi"]
   venue: "Findings of EMNLP"
+  venue_short: "EMNLP"
+  paper: "https://aclanthology.org/2026.findings-emnlp.1188/"
   tags: ["LLM", "Knowledge Editing", "Mechanistic Interpretability"]
-  pdf:
+  pdf: "https://aclanthology.org/2026.findings-emnlp.1188.pdf"
   arxiv:
   code:
   project_url:

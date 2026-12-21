@@ -1,6 +1,8 @@
 - title: "When Format Changes Meaning: Investigating Semantic Inconsistency of Large Language Models"
   authors: ["Cheongwoong Kang", "Jongeun Baek", "Yeonjea Kim", "Jaesik Choi"]
   venue: "Findings of EMNLP"
+  venue_short: "EMNLP"
+  paper: "https://aclanthology.org/2025.findings-emnlp.143/"
   tags: ["LLM", "Semantic Inconsistency"]
   pdf: "https://aclanthology.org/2025.findings-emnlp.143.pdf"
   arxiv:
